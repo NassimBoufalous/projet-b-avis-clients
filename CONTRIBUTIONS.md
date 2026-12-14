@@ -9,3 +9,7 @@ Groupe : ADDI Younes, Nassim BOUFALOUS
 | 1.1.a – 1.1.e (problématique) et 1.2.a – 1.2.f (qualification, tableau qualité) | Nassim |
 | 1.3.a – 1.3.f (analyse exploratoire, nettoyage, termes discriminants) | Younes |
 | 1.4.a – 1.4.e (séparation, TF-IDF, démonstration de la fuite, dataset nettoyé) | Younes |
+| 1.5.a – 1.5.e (régressions daily_sales, premier modèle) | Nassim |
+| Questions de recul, bonus C1.1, C1.2, A1.1, A1.2 | Nassim et Younes |
+
+Fichiers produits : `outputs/J1/tableau_qualite.csv`, `outputs/J1/dataset_clean.csv`.
