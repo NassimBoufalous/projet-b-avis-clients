@@ -1,0 +1,9 @@
+# Contributions — Projet B (Avis clients)
+
+Groupe : ADDI Younes, Nassim BOUFALOUS
+
+## Jour 1 — `notebooks/tp/TP_J1_B.ipynb`
+
+| Étapes | Réalisé par |
+|---|---|
+| 1.1.a – 1.1.e (problématique) et 1.2.a – 1.2.f (qualification, tableau qualité) | Nassim |

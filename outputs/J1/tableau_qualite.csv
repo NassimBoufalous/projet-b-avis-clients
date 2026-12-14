@@ -1,0 +1,8 @@
+contrôle,résultat,décision,justification
+valeurs manquantes,"2 titres manquants, 0 contenu manquant",titre manquant remplacé par une chaîne vide,le contenu reste exploitable ; supprimer ces avis ferait perdre de l'information
+doublons exacts,0 doublon,aucune suppression,"aucun avis compté deux fois, pas de risque qu'un même avis soit à la fois en train et en test"
+valeurs de la cible,"0 label hors {0, 1} ; 15 000 / 15 000",séparation train/val/test stratifiée,classes équilibrées : on conserve la proportion 50/50 dans chaque jeu
+textes vides,0 contenu vide,aucune suppression,tous les avis ont un texte à analyser
+avis très courts (< 10 mots),7 avis,conservés,très peu nombreux et ce sont de vrais avis ; le titre complète l'information
+longueur moyenne par classe,420 car. (nég.) contre 390 (pos.),longueur non utilisée seule comme variable,écart faible entre classes : la longueur ne suffit pas à prédire la polarité
+mots vides (stop words),'not' fait partie des ENGLISH_STOP_WORDS (étape 1.3.c),mots vides non supprimés,supprimer les négations inverse le sens d'un avis
