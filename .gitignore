@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+data/
+*.pdf
+!note_methodologique.pdf
+app/logs/*.csv
+app/models/model.joblib
