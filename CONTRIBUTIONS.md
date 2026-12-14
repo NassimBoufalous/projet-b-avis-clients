@@ -7,3 +7,4 @@ Groupe : ADDI Younes, Nassim BOUFALOUS
 | Étapes | Réalisé par |
 |---|---|
 | 1.1.a – 1.1.e (problématique) et 1.2.a – 1.2.f (qualification, tableau qualité) | Nassim |
+| 1.3.a – 1.3.f (analyse exploratoire, nettoyage, termes discriminants) | Younes |
