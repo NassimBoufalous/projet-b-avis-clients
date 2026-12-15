@@ -22,3 +22,7 @@ Fichiers produits : `outputs/J1/tableau_qualite.csv`, `outputs/J1/dataset_clean.
 | 2.2.a – 2.2.c (Naive Bayes, régression logistique, SVM linéaire) | Nassim |
 | 2.3.a – 2.3.c (tableau comparatif, courbe de complexité, diagnostic) | Nassim |
 | 2.4.a – 2.4.f (segmentation K-Means, choix de k, noms, Ward, export) | Younes |
+| 2.5.a – 2.5.b (interprétation des coefficients, justification du modèle) | Nassim |
+| Questions de recul | Nassim et Younes |
+
+Fichiers produits : `outputs/J2/tableau_comparatif.csv`, `outputs/J2/segments.csv`.
