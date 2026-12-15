@@ -19,3 +19,5 @@ Fichiers produits : `outputs/J1/tableau_qualite.csv`, `outputs/J1/dataset_clean.
 | Étapes | Réalisé par |
 |---|---|
 | 2.1.a – 2.1.d (protocole, fonction d'évaluation, référence naïve, métrique) | Nassim |
+| 2.2.a – 2.2.c (Naive Bayes, régression logistique, SVM linéaire) | Nassim |
+| 2.3.a – 2.3.c (tableau comparatif, courbe de complexité, diagnostic) | Nassim |
