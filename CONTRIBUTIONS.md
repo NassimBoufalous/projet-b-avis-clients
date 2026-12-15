@@ -13,3 +13,9 @@ Groupe : ADDI Younes, Nassim BOUFALOUS
 | Questions de recul, bonus C1.1, C1.2, A1.1, A1.2 | Nassim et Younes |
 
 Fichiers produits : `outputs/J1/tableau_qualite.csv`, `outputs/J1/dataset_clean.csv`.
+
+## Jour 2 — `notebooks/tp/TP_J2_B.ipynb`
+
+| Étapes | Réalisé par |
+|---|---|
+| 2.1.a – 2.1.d (protocole, fonction d'évaluation, référence naïve, métrique) | Nassim |
