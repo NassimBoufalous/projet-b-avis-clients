@@ -26,3 +26,9 @@ Fichiers produits : `outputs/J1/tableau_qualite.csv`, `outputs/J1/dataset_clean.
 | Questions de recul | Nassim et Younes |
 
 Fichiers produits : `outputs/J2/tableau_comparatif.csv`, `outputs/J2/segments.csv`.
+
+## Jour 3 — `notebooks/tp/TP_J3_B.ipynb`
+
+| Étapes | Réalisé par |
+|---|---|
+| 3.1.a – 3.1.c (jeu de développement, validation croisée, significativité des écarts) | Nassim |
