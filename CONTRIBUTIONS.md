@@ -36,3 +36,6 @@ Fichiers produits : `outputs/J2/tableau_comparatif.csv`, `outputs/J2/segments.cs
 | 3.3.a – 3.3.g (évaluation finale sur le test, ROC, bootstrap, courbe d'apprentissage, sauvegarde) | Nassim |
 | 3.4.a – 3.4.e (MLP Keras : entrées, architecture, EarlyStopping, courbes, évaluation) | Younes |
 | 3.5.a – 3.5.c (diagnostic : réseau surdimensionné, taille de batch) | Younes |
+| 3.6.a – 3.6.b (comparaison ML / DL, analyse des performances et des limites, questions de recul) | Nassim et Younes |
+
+Fichiers produits : `models/modele_optimise.joblib`, `outputs/J3/comparaison_ml_dl.csv`.

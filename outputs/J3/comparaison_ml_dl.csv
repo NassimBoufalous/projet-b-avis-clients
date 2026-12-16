@@ -1,0 +1,4 @@
+modèle,accuracy,precision,recall,f1,roc_auc,temps_fit_s
+Logistique optimisée (TF-IDF),0.898,0.891,0.907,0.899,0.963,6.939
+"MLP Keras (5000-64-1, dropout 0,5)",0.887,0.89,0.884,0.887,0.957,14.104
+Naive Bayes (TF-IDF),0.879,0.884,0.873,0.878,0.95,5.355
