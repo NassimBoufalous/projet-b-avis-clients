@@ -34,3 +34,4 @@ Fichiers produits : `outputs/J2/tableau_comparatif.csv`, `outputs/J2/segments.cs
 | 3.1.a – 3.1.c (jeu de développement, validation croisée, significativité des écarts) | Nassim |
 | 3.2.a – 3.2.c (recherche d'hyperparamètres, probabilités hors-échantillon, choix du seuil) | Nassim |
 | 3.3.a – 3.3.g (évaluation finale sur le test, ROC, bootstrap, courbe d'apprentissage, sauvegarde) | Nassim |
+| 3.4.a – 3.4.e (MLP Keras : entrées, architecture, EarlyStopping, courbes, évaluation) | Younes |
