@@ -35,3 +35,4 @@ Fichiers produits : `outputs/J2/tableau_comparatif.csv`, `outputs/J2/segments.cs
 | 3.2.a – 3.2.c (recherche d'hyperparamètres, probabilités hors-échantillon, choix du seuil) | Nassim |
 | 3.3.a – 3.3.g (évaluation finale sur le test, ROC, bootstrap, courbe d'apprentissage, sauvegarde) | Nassim |
 | 3.4.a – 3.4.e (MLP Keras : entrées, architecture, EarlyStopping, courbes, évaluation) | Younes |
+| 3.5.a – 3.5.c (diagnostic : réseau surdimensionné, taille de batch) | Younes |
