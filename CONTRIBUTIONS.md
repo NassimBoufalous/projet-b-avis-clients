@@ -32,3 +32,4 @@ Fichiers produits : `outputs/J2/tableau_comparatif.csv`, `outputs/J2/segments.cs
 | Étapes | Réalisé par |
 |---|---|
 | 3.1.a – 3.1.c (jeu de développement, validation croisée, significativité des écarts) | Nassim |
+| 3.2.a – 3.2.c (recherche d'hyperparamètres, probabilités hors-échantillon, choix du seuil) | Nassim |
