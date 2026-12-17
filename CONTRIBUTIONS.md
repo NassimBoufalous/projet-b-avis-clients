@@ -45,3 +45,4 @@ Fichiers produits : `models/modele_optimise.joblib`, `outputs/J3/comparaison_ml_
 | Étapes | Réalisé par |
 |---|---|
 | 4.1.a – 4.1.f (train_model.py, pipeline complet, fiche model.json, rechargement) | Nassim |
+| 4.2.a – 4.2.c et 4.3.a (contrat Pydantic, POST /predict, avertissements, erreurs 400 / 422 / 503 / 500) | Nassim |
