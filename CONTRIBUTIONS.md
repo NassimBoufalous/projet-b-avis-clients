@@ -39,3 +39,9 @@ Fichiers produits : `outputs/J2/tableau_comparatif.csv`, `outputs/J2/segments.cs
 | 3.6.a – 3.6.b (comparaison ML / DL, analyse des performances et des limites, questions de recul) | Nassim et Younes |
 
 Fichiers produits : `models/modele_optimise.joblib`, `outputs/J3/comparaison_ml_dl.csv`.
+
+## Jour 4 — `app/` et `preuves_J4/`
+
+| Étapes | Réalisé par |
+|---|---|
+| 4.1.a – 4.1.f (train_model.py, pipeline complet, fiche model.json, rechargement) | Nassim |

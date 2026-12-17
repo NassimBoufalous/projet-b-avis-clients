@@ -1,0 +1,44 @@
+{
+  "model_name": "sentiment_avis_tfidf_logistique",
+  "model_version": "1.0.0",
+  "created_at_utc": "2026-12-14T12:45:40+00:00",
+  "python": "3.11.9",
+  "scikit_learn": "1.9.1",
+  "random_state": 42,
+  "training_data": "data/processed/projet_B/amazon_reviews_30k.csv",
+  "training_data_sha256": "c12900144f7628475e47064e9885e3fbcbe2c81545d1129ebf4e0c646b2208a6",
+  "n_dev_rows": 24000,
+  "n_test_rows": 6000,
+  "positive_rate_dev": 0.5,
+  "features": {
+    "text": "titre + '. ' + contenu de l'avis, texte brut en anglais (3 à 5 000 caractères)"
+  },
+  "preprocessing": "api.features.nettoyer (minuscules, URL et ponctuation retirées, mots vides conservés)",
+  "estimator": {
+    "vectorizer": "TfidfVectorizer(ngram_range=(1, 2), min_df=3, sublinear_tf=True)",
+    "classifier": "LogisticRegression(C=8, max_iter=2000)"
+  },
+  "target": {
+    "0": "negative (1-2 étoiles)",
+    "1": "positive (4-5 étoiles)"
+  },
+  "decision_threshold": 0.5,
+  "ambiguity_zone": [
+    0.4,
+    0.6
+  ],
+  "test_metrics": {
+    "accuracy": 0.9028,
+    "precision": 0.9073,
+    "recall": 0.8973,
+    "f1": 0.9023,
+    "roc_auc": 0.9653
+  },
+  "limits": [
+    "classe la polarité d'un avis ; ne détecte PAS les faux avis",
+    "anglais uniquement",
+    "pas de classe neutre (avis 3 étoiles absents de l'entraînement)",
+    "négations, ironie et avis mitigés mal compris (modèle sac de mots)",
+    "échantillon équilibré 50/50 : la proportion réelle d'avis négatifs peut différer"
+  ]
+}
