@@ -50,3 +50,6 @@ Fichiers produits : `models/modele_optimise.joblib`, `outputs/J3/comparaison_ml_
 | 4.5.a – 4.5.e (tests pytest de l'API) | Nassim |
 | 4.4.a – 4.4.d (WebApp Streamlit qui appelle l'API, gestion des erreurs, limites affichées, captures) | Younes |
 | 4.6.a (README : objectif, limites, installation, commandes, requête curl réelle) | Younes |
+| 4.6.b – 4.6.c (note méthodologique, réflexion MLOps, questions de recul) | Nassim et Younes |
+
+Fichiers produits : `app/models/model.json` (+ `model.joblib`, régénérable), `preuves_J4/`, `README.md`, `note_methodologique.pdf`.
