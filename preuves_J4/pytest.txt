@@ -1,0 +1,26 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\nboufalo\IA MACHINE LEARNING\.venv\Scripts\python.exe
+rootdir: C:\Users\nboufalo\IA MACHINE LEARNING\3_PROJET_B_REVIEWS\app
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.14.10
+collecting ... collected 10 items
+
+tests/test_api.py::test_health PASSED                                    [ 10%]
+tests/test_api.py::test_prediction_valide PASSED                         [ 20%]
+tests/test_api.py::test_hors_bornes[2_caracteres] PASSED                 [ 30%]
+tests/test_api.py::test_hors_bornes[5001_caracteres] PASSED              [ 40%]
+tests/test_api.py::test_hors_bornes[espaces_seulement] PASSED            [ 50%]
+tests/test_api.py::test_champ_manquant PASSED                            [ 60%]
+tests/test_api.py::test_champ_en_trop PASSED                             [ 70%]
+tests/test_api.py::test_avis_clairement_positif PASSED                   [ 80%]
+tests/test_api.py::test_avis_clairement_negatif PASSED                   [ 90%]
+tests/test_api.py::test_avertissement_texte_d_un_mot PASSED              [100%]
+
+============================== warnings summary ===============================
+..\..\.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\nboufalo\IA MACHINE LEARNING\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 10 passed, 1 warning in 12.35s ========================
